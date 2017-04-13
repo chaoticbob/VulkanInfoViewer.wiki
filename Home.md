@@ -1,3 +1,4 @@
+````
 Add this to usr/share/X11/xorg.conf.d/20-intel.conf (create it if it doesn't exist)
 Section "Device"
    Identifier  "Intel Graphics"
@@ -15,3 +16,4 @@ cd build
 make
 sudo make install
 sudo cp src/intel/vulkan/intel_icd.x86_64.json /usr/share/vulkan/icd.d
+````
